@@ -1,6 +1,6 @@
-# GripperScope
+# Gripper Air Pressure Real-Time Monitoring and Control Software
 
-<!-- 夹爪气压实时监控与控制软件 -->
+> 夹爪气压实时监控与控制软件
 
 A PyQt5-based desktop application for real-time monitoring and control of pneumatic grippers via serial communication (Modbus RTU protocol).
 
@@ -50,8 +50,8 @@ A PyQt5-based desktop application for real-time monitoring and control of pneuma
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/GripperScope.git
-cd GripperScope
+git clone https://github.com/yourusername/Gripper-air-pressure-real-time-monitoring-and-control-software.git
+cd Gripper-air-pressure-real-time-monitoring-and-control-software
 
 # Install dependencies
 pip install -r requirements.txt
@@ -90,7 +90,7 @@ Pressure data is returned as 4-byte big-endian float (kPa).
 ## Project Structure
 
 ```
-GripperScope/
+Gripper-air-pressure-real-time-monitoring-and-control-software/
 ├── main.py                    # Main application entry point
 ├── lzh_ui.py                  # Auto-generated UI layout
 ├── lzh_ui.ui                  # Qt Designer UI file
