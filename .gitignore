@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Log files
+Gripper_Log_*.csv
+
+# PyInstaller
+*.spec
+*.manifest
+
+# OS
+.DS_Store
+Thumbs.db
